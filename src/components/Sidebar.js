@@ -43,10 +43,10 @@ export default function Sidebar({
         </div>
         <span className="logo-text">InEx<span>-tracker</span></span>
       </div>
-      <h1> change </h2>
+      
       <nav className="sidebar-nav">
         <ul>
-  <h1>changes success</h1>
+  <h1>changesss success</h1>
           <li>
             <button 
               className={`nav-btn ${activeView === 'dashboard' ? 'active' : ''}`} 
