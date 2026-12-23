@@ -46,7 +46,7 @@ export default function Sidebar({
       
       <nav className="sidebar-nav">
         <ul>
-  <h1>change</h1>
+  <h1>changesss</h1>
           <li>
             <button 
               className={`nav-btn ${activeView === 'dashboard' ? 'active' : ''}`} 
